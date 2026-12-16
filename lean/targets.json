@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232844-6C56-DivisorSumEquationHasPositiveLinearSolutionAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9f42b351f9222cd80c060ea12647690b8bcc6cc9d6ca4513cefc1003e37e6891",
+      "source": {
+        "revision": "3ba23d5da81e249313049ce146809eadc4a544c3",
+        "path": "README.md",
+        "sha256": "e1d3d4374b5e469efda0f8ab73889ebc9341c05e2a231cbfeaeef506e8b61f0f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Divisibility, problem B15, page 105, the paragraph beginning “Erdős asks how many solutions” and asking whether the count has a linear main term.",
+        "prior_credit": "Paul Erdős posed the counting question. Richard K. Guy reports it in B15. T. F. Bloom’s Erdős Problems entry explicitly asks for a positive leading constant."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $S(x)$ be the number of ordered pairs $(a,b)$ satisfying\n$$\na+b\\le x\n\\qquad\\text{and}\\qquad\n\\sigma(a)+\\sigma(b)=\\sigma(a+b).\n$$\nDoes there exist a real constant $c>0$ such that $S(x)\\sim cx$ as $x\\to+\\infty$?",
+          "title": "Erdős Problem 1061 on a linear asymptotic for the solutions of a divisor-sum equation",
+          "value": "The formal statement specifies the solutions being counted and asks whether their count divided by the sum bound converges to a positive constant. Counting up to exchange of the two summands only changes the scale of that constant."
+        },
+        "zh": {
+          "statement": "记 $S(x)$ 为满足下列条件的有序对 $(a,b)$ 的个数。\n$$\na+b\\le x,\n\\qquad\n\\sigma(a)+\\sigma(b)=\\sigma(a+b).\n$$\n是否存在实常数 $c>0$，使得当 $x\\to+\\infty$ 时，$S(x)\\sim cx$？",
+          "title": "埃尔德什第 1061 题：约数和等式的解数是否有线性渐近式",
+          "value": "形式命题明确计入哪些解，并询问解数除以两数之和的上限后是否收敛到正的常数。将交换两个加数所得的解合并计数，只会改变该常数的倍数。"
+        }
+      }
+    }
+  }
 }
